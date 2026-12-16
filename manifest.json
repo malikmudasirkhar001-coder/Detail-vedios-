@@ -1,0 +1,26 @@
+{
+  "name": "AI TikTok اپلوڈ شیڈولر اور الرٹس",
+  "short_name": "TikTok AI Alerts",
+  "description": "AI پر مبنی TikTok اپلوڈ اوقات اور خودکار پاکستان ٹائم (Asia/Karachi) نوٹیفیکیشن سسٹم",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "dir": "rtl",
+  "lang": "ur",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3046/3046121.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3046/3046121.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
