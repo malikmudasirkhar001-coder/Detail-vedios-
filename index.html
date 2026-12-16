@@ -7,11 +7,11 @@
   <title>AI TikTok اپلوڈ شیڈولر اور خودکار الرٹ سسٹم (Asia/Karachi)</title>
 
   <!-- PWA Manifest & Notification Helper -->
-  <link rel="manifest" href="/manifest.json" />
+  <link rel="manifest" href="manifest.json" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script src="/notifications.js"></script>
+  <script src="notifications.js"></script>
 
   <style>
     :root {
@@ -1209,9 +1209,7 @@
       if (!file) return;
       const reader = new FileReader();
       reader.onload = (e) => {
-        const lines = e.target.result.split(/
-?
-/).filter(Boolean);
+        const lines = e.target.result.split(/\r?\n/).filter(Boolean);
         let added = 0;
         // Expected CSV columns: day(0-6), time(HH:MM), views, likes, comments, shares
         lines.slice(1).forEach((line, idx) => {
@@ -1304,8 +1302,7 @@
       });
 
       lines.push('END:VCALENDAR');
-      const blob = new Blob([lines.join('
-')], { type: 'text/calendar;charset=utf-8' });
+      const blob = new Blob([lines.join('\r\n')], { type: 'text/calendar;charset=utf-8' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
